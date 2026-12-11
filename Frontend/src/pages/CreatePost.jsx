@@ -13,8 +13,8 @@ const CreatePost = () => {
 
         const formData = new FormData(e.target)
 
-        axios.post("http://localhost:3000/create-post", formData)
-            .then((res) => {
+        axios.post("import.meta.env.VITE_API_URL/create-post", formData)
+            .then(() => {
 
                 navigate("/feed")
 
