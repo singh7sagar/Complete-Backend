@@ -8,7 +8,7 @@ const Feed = () => {
 
     useEffect(()=>{
 
-        axios.get(`{import.meta.env.VITE_API_URL}/posts`)
+        axios.get(`${import.meta.env.VITE_API_URL}/posts`)
         .then((res)=>{
 
             setPosts(res.data.posts)
@@ -31,7 +31,7 @@ const Feed = () => {
                         </div>
                     ))
                 ) : (
-                    <h1>No posts available</h1>
+                    <h1>Loading Posts..</h1>
                 )
             }
 

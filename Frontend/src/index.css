@@ -7,7 +7,7 @@
 html,
 body,
 #root {
-  background-color: black;
+  background-color:  #a14fea;
   height: 100%;
   width: 100%;
 }
@@ -24,7 +24,7 @@ html{
   gap:20px;
   height: 100%;
   width: 100%;
-  background-color: black;
+  background-color:rgb(103, 197, 248)
   
 }
 
@@ -37,7 +37,8 @@ html{
   padding: 20px;
   border-radius: 8px;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-  background-color: aqua;
+  border: 5px dashed black;
+  background-color:rgb(160, 103, 246)
 }
 
 .create-post-section input,
@@ -58,33 +59,65 @@ html{
   cursor: pointer;
 }
 
+
 .feed-section{
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: start;
+  flex-direction: row;
+  
+  flex-wrap: wrap;
+  align-items: start;
+  justify-content: center;
   gap:20px;
   height: 100%;
   width: 100%;
-  background-color: #f0f2f5;
+  background-color: #a14fea;
   padding:20px;
+  margin-top:50px;
 }
+
+
 
 .post-card {
   background-color: white;
   padding: 20px;
   border-radius: 8px;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  
+  height: 450px;
   width: 400px;
   margin-bottom: 20px;
+
+  position: relative;
+  background-color: #181717f1;
 }
+
+/* .post-card #line{
+  position: absolute;
+  bottom: 500px;
+} */
 
 .post-card img {
   max-width: 100%;
   border-radius: 8px;
   margin-top: 10px;
+  height: 350px;
+  width: 350px;
+
+  position: absolute;
+  top:20px;
+
+  border: 2px solid rgb(113, 234, 7);
+
+
 }
 
-.post-card h3 {
+.post-card p {
   margin-bottom: 10px;
+  font-weight: 700;
+
+  color:cyan;
+  position: absolute;
+  top: 400px;
+  left: 20px;
+  border-bottom: 2px solid cyan;
 }
