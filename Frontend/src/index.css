@@ -66,8 +66,8 @@ html{
   color:black;
 
   font-weight: 1000;
-  height:30px;
-  width:135px;
+  height:35px;
+  width:145px;
 
   border-radius: 8px;
 
@@ -75,12 +75,31 @@ html{
 
   position:absolute;
 
-  top: 28px;
-  right:90px;
+  top: 30px;
+  right:85px;
 
-  padding-bottom: 30px;
+  padding-bottom: 35px;
 
   border: 2px solid black;
+
+}
+
+
+.feed-section #upl_btn{
+  background-color: rgb(10, 222, 10);
+
+  font-weight: 800;
+  height:40px;
+  width:135px;
+
+  border-radius: 8px;
+
+  font-size: medium;
+
+  position: absolute;
+
+  top: 28px;
+  right:70px;
 
 }
 
@@ -101,23 +120,7 @@ html{
   margin-top:70px;
 }
 
-.feed-section #upl_btn{
-  background-color: rgb(10, 222, 10);
 
-  font-weight: 800;
-  height:35px;
-  width:135px;
-
-  border-radius: 8px;
-
-  font-size: medium;
-
-  position: absolute;
-
-  top: 28px;
-  right:70px;
-
-}
 
 
 .post-card {
