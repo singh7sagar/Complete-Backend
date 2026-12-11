@@ -37,6 +37,9 @@ const CreatePost = () => {
                 <input type="text" name='caption' placeholder='Enter caption' required />
                 <button type='submit' >Submit</button>
 
+                <button id="feed_btn" type='button'  onClick={() => navigate('/feed')}> See Posts </button>
+            
+
             </form>
 
         </section>

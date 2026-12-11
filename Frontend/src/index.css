@@ -60,6 +60,32 @@ html{
 }
 
 
+
+#feed_btn{
+  background-color: rgb(10, 222, 10);
+  color:black;
+
+  font-weight: 1000;
+  height:30px;
+  width:135px;
+
+  border-radius: 8px;
+
+  font-size:17px;
+
+  position:absolute;
+
+  top: 28px;
+  right:90px;
+
+  padding-bottom: 30px;
+
+  border: 2px solid black;
+
+}
+
+
+
 .feed-section{
   display: flex;
   flex-direction: row;
@@ -72,9 +98,26 @@ html{
   width: 100%;
   background-color: #a14fea;
   padding:20px;
-  margin-top:50px;
+  margin-top:70px;
 }
 
+.feed-section #upl_btn{
+  background-color: rgb(10, 222, 10);
+
+  font-weight: 800;
+  height:35px;
+  width:135px;
+
+  border-radius: 8px;
+
+  font-size: medium;
+
+  position: absolute;
+
+  top: 28px;
+  right:70px;
+
+}
 
 
 .post-card {

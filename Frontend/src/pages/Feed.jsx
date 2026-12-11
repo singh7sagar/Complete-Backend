@@ -1,8 +1,12 @@
-import React, { useState,useEffect } from 'react'
+import React, { useState,useEffect} from 'react'
+import { useNavigate } from 'react-router-dom'
 import axios from "axios"
 
 
 const Feed = () => {
+
+    const navigate = useNavigate();
+
 
     const [ posts, setPosts ] = useState([])
 
@@ -20,6 +24,7 @@ const Feed = () => {
 
     return (
 
+<>
         <section className='feed-section' >
 
             {
@@ -35,7 +40,15 @@ const Feed = () => {
                 )
             }
 
+
+            
+            <button id="upl_btn" type='button'  onClick={() => navigate('/create-post')}> Create Post </button>
+            
+            
         </section>
+
+
+            </>
 
     )
 }
