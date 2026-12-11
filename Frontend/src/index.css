@@ -7,6 +7,7 @@
 html,
 body,
 #root {
+  background-color: black;
   height: 100%;
   width: 100%;
 }
@@ -23,7 +24,7 @@ html{
   gap:20px;
   height: 100%;
   width: 100%;
-  background-color: #f0f2f5;
+  background-color: aqua;
 }
 
 .create-post-section form{
