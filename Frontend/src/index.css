@@ -24,7 +24,8 @@ html{
   gap:20px;
   height: 100%;
   width: 100%;
-  background-color: aqua;
+  background-color: black;
+  
 }
 
 .create-post-section form{
@@ -36,6 +37,7 @@ html{
   padding: 20px;
   border-radius: 8px;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  background-color: aqua;
 }
 
 .create-post-section input,
