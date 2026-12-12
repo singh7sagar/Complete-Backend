@@ -5,11 +5,17 @@ import { useNavigate } from "react-router-dom"
 
 const CreatePost = () => {
 
-    const navigate = useNavigate()
+    const navigate = useNavigate();
+
+
 
     const handleSubmit = async (e) => {
         e.preventDefault()
 
+        const submitBtn = e.nativeEvent.submitter;
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Uploading...";
 
         const formData = new FormData(e.target)
 
@@ -35,7 +41,7 @@ const CreatePost = () => {
 
                 <input type="file" name="image" accept="image/*" />
                 <input type="text" name='caption' placeholder='Enter caption' required />
-                <button type='submit' >Submit</button>
+                <button type='submit'>Submit</button>
 
                 <button id="feed_btn" type='button'  onClick={() => navigate('/feed')}> See Posts </button>
             
