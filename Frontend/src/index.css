@@ -4,6 +4,18 @@
   box-sizing: border-box;
 }
 
+.loading{
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+
+.loading hr{
+  background-color: blue;
+  border: 2px solid rgba(23, 27, 146, 0.95);
+  width:5.9cm;
+}
+
 html,
 body,
 #root {
@@ -20,12 +32,19 @@ html{
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
+  justify-content: start;
   gap:20px;
   height: 100%;
   width: 100%;
-  background-color:rgb(103, 197, 248)
+  background-color:rgb(103, 197, 248);
+
   
+}
+
+.create-post-section h1{
+  
+  position: absolute;
+  top:2.59cm;
 }
 
 .create-post-section form{
@@ -38,7 +57,11 @@ html{
   border-radius: 8px;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
   border: 5px dashed black;
-  background-color:rgb(160, 103, 246)
+  background-color:rgb(160, 103, 246);
+
+  position: absolute;
+  top:4cm;
+
 }
 
 .create-post-section input,
@@ -61,7 +84,10 @@ html{
 
 
 
-#feed_btn{
+#feed_btn{                 
+  
+  /*From Create Post*/
+  
   background-color: rgb(10, 222, 10);
   color:black;
 
@@ -78,7 +104,6 @@ html{
   top: 30px;
   right:85px;
 
-  padding-bottom: 35px;
 
   border: 2px solid black;
 

@@ -1,4 +1,4 @@
-import React, { useState,useEffect} from 'react'
+import { useState,useEffect} from 'react'
 import { useNavigate } from 'react-router-dom'
 import axios from "axios"
 
@@ -36,7 +36,16 @@ const Feed = () => {
                         </div>
                     ))
                 ) : (
-                    <h1>Loading Posts..</h1>
+               <div className="loading">
+
+                    <h1>Loading Posts...</h1>
+                    <hr />
+                    <br />
+
+                    <h1>Free Instances take time to Boot Up</h1>
+                    <h1>Wait for atleast 10 seconds...</h1>
+
+                </div>
                 )
             }
 
